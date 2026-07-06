@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A premium, fully responsive landing page demonstrating modern CSS layouts including Flexbox, CSS Grid, sticky positioning, and animations.">
+  <title>ApexFlow | Modern Layout Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Inter and Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#" class="logo" id="logo">
+        <span class="logo-accent">Apex</span>Flow
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#footer" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#features" class="btn btn-sm btn-primary">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-tag">Transform Your Web Design</span>
+          <h1 class="hero-title">Beautiful layouts, crafted with precision.</h1>
+          <p class="hero-description">
+            Experience the power of modern CSS Grid and Flexbox layouts. We build high-performance, responsive web interfaces that engage users and drive conversions.
+          </p>
+          <div class="hero-actions">
+            <a href="#features" class="btn btn-lg btn-primary">Explore Features</a>
+            <a href="#about" class="btn btn-lg btn-outline">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="hero-image-wrapper">
+            <img src="images/hero.jpg" alt="Futuristic Tech Abstract Workspace" class="hero-image" id="hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (CSS Grid) -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Core Features</span>
+          <h2 class="section-title">Designed for Modern Web Standards</h2>
+          <p class="section-subtitle">
+            Leveraging powerful CSS modules to build clean, efficient, and robust front-end architectures.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature Card 1 -->
+          <div class="feature-card">
+            <div class="card-image-wrapper">
+              <img src="images/feature1.jpg" alt="CSS Grid Illustration" class="card-image">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">CSS Grid</span>
+              <h3 class="card-title">Flexible Grids</h3>
+              <p class="card-description">
+                Utilizing the power of CSS Grid to create multi-dimensional responsive layouts that adapt dynamically to any screen width.
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature Card 2 -->
+          <div class="feature-card">
+            <div class="card-image-wrapper">
+              <img src="images/feature2.jpg" alt="Speed Optimization Illustration" class="card-image">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Performance</span>
+              <h3 class="card-title">Fast Loading</h3>
+              <p class="card-description">
+                Optimized layouts without heavy framework overhead. Lightweight HTML5 and clean CSS structure for lighting-fast performance.
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature Card 3 -->
+          <div class="feature-card">
+            <div class="card-image-wrapper">
+              <img src="images/feature3.jpg" alt="Responsive Screen Outlines" class="card-image">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Responsive</span>
+              <h3 class="card-title">Device Adaptive</h3>
+              <p class="card-description">
+                Tailored CSS media queries ensure the user experience is fluid and seamless across desktops, tablets, and mobile screens.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (Flexbox 2-Column) -->
+    <section class="about" id="about">
+      <div class="container about-container">
+        <div class="about-media">
+          <div class="about-image-wrapper">
+            <img src="images/hero.jpg" alt="Responsive Workspace" class="about-image">
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">About Our Philosophy</span>
+          <h2 class="section-title">Bridging Creativity and Layout Logic</h2>
+          <p class="about-text">
+            We believe that layouts are the backbone of digital communication. By structuring elements logically and style-defining them dynamically with pure CSS, we establish harmony and flow.
+          </p>
+          <p class="about-text">
+            No heavy JavaScript libraries or generic third-party frameworks. Only clean semantic elements, modern CSS parameters, and smooth animations that deliver a premium native feel.
+          </p>
+          <div class="about-features-list">
+            <div class="about-feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Clean Semantic Code Structure</span>
+            </div>
+            <div class="about-feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Subtle Micro-Animations & Shadows</span>
+            </div>
+            <div class="about-feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Mobile-First Responsive Layouts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section (Flexbox Row) -->
+    <section class="stats" id="stats">
+      <div class="container stats-container">
+        <!-- Stat Item 1 -->
+        <div class="stat-item">
+          <span class="stat-number">1000+</span>
+          <span class="stat-label">Happy Users</span>
+        </div>
+        <!-- Stat Item 2 -->
+        <div class="stat-item">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <!-- Stat Item 3 -->
+        <div class="stat-item">
+          <span class="stat-number">99%</span>
+          <span class="stat-label">Satisfaction</span>
+        </div>
+        <!-- Stat Item 4 -->
+        <div class="stat-item">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label">Support</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call To Action Section (Centered Card) -->
+    <section class="cta" id="cta">
+      <div class="container">
+        <div class="cta-card">
+          <h2 class="cta-title">Ready to Build Premium Layouts?</h2>
+          <p class="cta-description">
+            Master the fundamentals of Flexbox, CSS Grid, and responsive design by building elegant layout systems.
+          </p>
+          <a href="#features" class="btn btn-lg btn-white">Get Started Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer" id="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo">
+          <span class="logo-accent">Apex</span>Flow
+        </a>
+        <p class="footer-desc">
+          Building the future of web interfaces with clean layouts and responsive architectures.
+        </p>
+      </div>
+      
+      <div class="footer-nav">
+        <h4 class="footer-title">Links</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4 class="footer-title">Connect</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon" aria-label="Facebook">FB</a>
+          <a href="#" class="social-icon" aria-label="Twitter">TW</a>
+          <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">LN</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; 2026 ApexFlow. All rights reserved. Built for #cl-web-layoutcomprehension.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
